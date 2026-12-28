@@ -88,9 +88,9 @@
 ### First-Launch OS Authorization (Beta Builds Without Paid Commercial Certs)
 
 - **Windows (SmartScreen)**: Beta installers are not yet signed with a paid Microsoft Authenticode certificate. Verify the SHA-256 above, then click **More info → Run anyway** in SmartScreen.
-- **macOS (Gatekeeper)**: Open the DMG and drag **`SCIMS Beta.app`** into **Applications**. On first launch, if macOS says the developer cannot be verified or the app is damaged, run once in **Terminal**:
+- **macOS (Gatekeeper)**: Open the DMG and drag **`供应商客户信息管理系统.app`** into **Applications**. On first launch, if macOS says the developer cannot be verified or the app is damaged, run once in **Terminal**:
   ```bash
-  xattr -cr "/Applications/SCIMS Beta.app"
+  xattr -cr "/Applications/供应商客户信息管理系统.app"
   ```
   (Or go to **System Settings → Privacy & Security → Open Anyway**.)
 - **Safe Upgrades**: Every update verifies RSA manifest signatures + SHA-512 checksums and automatically creates a full workspace ZIP backup (`update-backups`) before installing.

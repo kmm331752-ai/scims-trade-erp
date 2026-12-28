@@ -83,9 +83,9 @@
 ### Autorización en la primera apertura (versiones beta sin certificado comercial)
 
 - **Windows (SmartScreen)**: comprueba el SHA-256 superior y haz clic en **«Más información» → «Ejecutar de todas formas»**.
-- **macOS (Gatekeeper)**: abre el DMG y arrastra **`SCIMS Beta.app`** a **Aplicaciones**. Si al abrirlo por primera vez macOS indica desarrollador no verificado, ejecuta una sola vez en **Terminal**:
+- **macOS (Gatekeeper)**: abre el DMG y arrastra **`供应商客户信息管理系统.app`** a **Aplicaciones**. Si al abrirlo por primera vez macOS indica desarrollador no verificado, ejecuta una sola vez en **Terminal**:
   ```bash
-  xattr -cr "/Applications/SCIMS Beta.app"
+  xattr -cr "/Applications/供应商客户信息管理系统.app"
   ```
   (O ve a **Ajustes del Sistema → Privacidad y seguridad → Abrir de todos modos**.)
 - Antes de cada actualización se genera automáticamente una copia de seguridad ZIP completa (`update-backups`).

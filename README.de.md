@@ -83,9 +83,9 @@
 ### Hinweis zum Erststart (Beta-Builds ohne kommerzielles Zertifikat)
 
 - **Windows (SmartScreen)**: Prüfen Sie den SHA-256-Hash oben und wählen Sie **„Weitere Informationen“ → „Trotzdem ausführen“**.
-- **macOS (Gatekeeper)**: Öffnen Sie das DMG und ziehen Sie **`SCIMS Beta.app`** in den Ordner **Programme (Applications)**. Falls macOS beim ersten Start eine Sicherheitswarnung anzeigt, führen Sie einmalig im **Terminal** aus:
+- **macOS (Gatekeeper)**: Öffnen Sie das DMG und ziehen Sie **`供应商客户信息管理系统.app`** in den Ordner **Programme (Applications)**. Falls macOS beim ersten Start eine Sicherheitswarnung anzeigt, führen Sie einmalig im **Terminal** aus:
   ```bash
-  xattr -cr "/Applications/SCIMS Beta.app"
+  xattr -cr "/Applications/供应商客户信息管理系统.app"
   ```
   (Alternativ unter **Systemeinstellungen → Datenschutz & Sicherheit → Dennoch öffnen**.)
 - Vor jedem Update erstellt SCIMS automatisch ein vollständiges ZIP-Backup Ihres Arbeitsbereichs (`update-backups`).

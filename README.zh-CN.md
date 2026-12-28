@@ -88,9 +88,9 @@
 ### 首次安装系统授权说明（内测版未购商业代码签名）
 
 - **Windows（SmartScreen 蓝框提示）**：核对上方 SHA-256 一致后，点击提示窗口中的 **「更多信息」→「仍要运行」** 即可安装；已安装 `beta.8/beta.9` 的老用户登录后自动后台下载，点底部绿色胶囊一键备份并重启升级。
-- **macOS（Gatekeeper 放行）**：打开 DMG 将 **`SCIMS Beta.app`** 拖入 **「应用程序（Applications）」** 后，如首次双击提示「无法验证开发者 / 已损坏」，打开 **「终端（Terminal）」** 执行一次：
+- **macOS（Gatekeeper 放行）**：打开 DMG 将 **`供应商客户信息管理系统.app`** 拖入 **「应用程序（Applications）」** 后，如首次双击提示「无法验证开发者 / 已损坏」，打开 **「终端（Terminal）」** 执行一次：
   ```bash
-  xattr -cr "/Applications/SCIMS Beta.app"
+  xattr -cr "/Applications/供应商客户信息管理系统.app"
   ```
   （或在「系统设置 → 隐私与安全性」点击 **「仍要打开」** 即可永久放行。）
 - **升级数据安全**：每次升级前自动将本地工作区（SQLite + 附件库）全量打包为 ZIP 备份至 `update-backups`，绝不覆盖用户数据。
