@@ -143,3 +143,7 @@ Die kostenlose Einladungs-Beta steht für Windows und macOS bereit (1 Code pro G
   <img src="assets/wechat-contact.jpg" width="320" alt="WeChat QR-Code von Lab" />
 </p>
 <p align="center">WeChat QR-Code scannen · <a href="assets/wechat-contact.jpg">Originalbild anzeigen</a></p>
+
+### 💬 SCIMS Beta-Nutzergruppe auf WeChat
+
+<img src="assets/wechat-group-qr.jpg" alt="SCIMS WeChat-Gruppen-QR-Code" width="220" />

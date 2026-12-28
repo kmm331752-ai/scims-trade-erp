@@ -143,3 +143,7 @@ flowchart LR
   <img src="assets/wechat-contact.jpg" width="320" alt="WeChat QR-код Lab" />
 </p>
 <p align="center">WeChat QR-код · <a href="assets/wechat-contact.jpg">Открыть оригинал</a></p>
+
+### 💬 Чат бета-пользователей SCIMS в WeChat
+
+<img src="assets/wechat-group-qr.jpg" alt="QR-код группы SCIMS в WeChat" width="220" />

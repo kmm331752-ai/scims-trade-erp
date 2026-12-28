@@ -199,3 +199,9 @@ To request a free beta activation code for Windows or macOS:
   <img src="assets/wechat-contact.jpg" width="320" alt="Lab WeChat QR Code" />
 </p>
 <p align="center">Scan WeChat QR Code · <a href="assets/wechat-contact.jpg">View full image</a></p>
+
+### 💬 Join SCIMS Beta User WeChat Group
+
+<img src="assets/wechat-group-qr.jpg" alt="SCIMS WeChat Beta Group QR Code" width="220" />
+
+> Group QR code is valid for 7 days; if expired, please scan the developer contact QR on [www.scims.gleeze.com/beta-code](https://www.scims.gleeze.com/beta-code).

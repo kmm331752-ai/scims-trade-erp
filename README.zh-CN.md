@@ -199,3 +199,9 @@ flowchart LR
   <img src="assets/wechat-contact.jpg" width="320" alt="Lab 的微信联系二维码" />
 </p>
 <p align="center">微信扫码添加好友 · <a href="assets/wechat-contact.jpg">查看原图</a> · 欢迎注明「SCIMS 试用申请 / 外贸 / 采购 / 合作交流」</p>
+
+### 💬 扫码加入 SCIMS 内测交流群
+
+<img src="assets/wechat-group-qr.jpg" alt="SCIMS 微信内测交流群二维码" width="220" />
+
+> 群聊二维码 7 天内有效；如已过期请前往 [官网自助领码页](https://www.scims.gleeze.com/beta-code) 添加开发者微信拉群。

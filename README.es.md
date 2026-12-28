@@ -143,3 +143,7 @@ La beta privada gratuita está disponible para Windows y macOS (1 código por di
   <img src="assets/wechat-contact.jpg" width="320" alt="Código QR de WeChat de Lab" />
 </p>
 <p align="center">Escanear código QR de WeChat · <a href="assets/wechat-contact.jpg">Ver imagen original</a></p>
+
+### 💬 Grupo de usuarios beta de SCIMS en WeChat
+
+<img src="assets/wechat-group-qr.jpg" alt="Código QR del grupo de WeChat de SCIMS" width="220" />
