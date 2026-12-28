@@ -22,7 +22,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/kmm331752-ai/scims-trade-erp/releases/tag/v1.3.53-beta.2"><img src="https://img.shields.io/badge/Latest-v1.3.53--beta.1-2563eb?style=flat-square" alt="Latest Release v1.3.53-beta.2" /></a>
+  <a href="https://github.com/kmm331752-ai/scims-trade-erp/releases/tag/v1.3.53-beta.3"><img src="https://img.shields.io/badge/Latest-v1.3.53--beta.1-2563eb?style=flat-square" alt="Latest Release v1.3.53-beta.3" /></a>
   <img src="https://img.shields.io/badge/Platform-Windows%20%7C%20macOS%20(M1--M4%20%2F%20Intel)-0f172a?style=flat-square" alt="Windows and macOS" />
   <img src="https://img.shields.io/badge/Storage-Local%20SQLite%20%7C%20Offline--First-059669?style=flat-square" alt="Local SQLite Offline First" />
   <img src="https://img.shields.io/badge/Database%20Schema-v30-475569?style=flat-square" alt="Schema v30" />
@@ -60,19 +60,19 @@
 
 ## Descarga, instalación y actualizaciones
 
-### Última versión beta: `v1.3.53-beta.2` (2026-12-25)
+### Última versión beta: `v1.3.53-beta.3` (2026-12-25)
 
 | Plataforma | Descarga directa del instalador | Tamaño | Notas |
 | --- | --- | --- | --- |
-| **Windows 10 / 11 (x64)** | [Supplier-Customer-Management-System-Beta-Setup-1.3.53-beta.2.exe](https://github.com/kmm331752-ai/scims-trade-erp/releases/download/v1.3.53-beta.2/Supplier-Customer-Management-System-Beta-Setup-1.3.53-beta.2.exe) | 142.1 MB | Acceso directo automático + descarga silenciosa y actualización en 1 clic |
-| **macOS Apple Silicon (M1–M4)** | [Supplier-Customer-Management-System-Beta-1.3.53-beta.2-arm64.dmg](https://github.com/kmm331752-ai/scims-trade-erp/releases/download/v1.3.53-beta.2/Supplier-Customer-Management-System-Beta-1.3.53-beta.2-arm64.dmg) | 174.8 MB | DMG nativo `arm64` con firma ad-hoc + verificación RSA/SHA-512 |
-| **macOS Intel (x64)** | [Supplier-Customer-Management-System-Beta-1.3.53-beta.2-x64.dmg](https://github.com/kmm331752-ai/scims-trade-erp/releases/download/v1.3.53-beta.2/Supplier-Customer-Management-System-Beta-1.3.53-beta.2-x64.dmg) | 181.4 MB | DMG nativo `x64` con firma ad-hoc + verificación RSA/SHA-512 |
+| **Windows 10 / 11 (x64)** | [Supplier-Customer-Management-System-Beta-Setup-1.3.53-beta.3.exe](https://github.com/kmm331752-ai/scims-trade-erp/releases/download/v1.3.53-beta.3/Supplier-Customer-Management-System-Beta-Setup-1.3.53-beta.3.exe) | 142.1 MB | Acceso directo automático + descarga silenciosa y actualización en 1 clic |
+| **macOS Apple Silicon (M1–M4)** | [Supplier-Customer-Management-System-Beta-1.3.53-beta.3-arm64.dmg](https://github.com/kmm331752-ai/scims-trade-erp/releases/download/v1.3.53-beta.3/Supplier-Customer-Management-System-Beta-1.3.53-beta.3-arm64.dmg) | 174.8 MB | DMG nativo `arm64` con firma ad-hoc + verificación RSA/SHA-512 |
+| **macOS Intel (x64)** | [Supplier-Customer-Management-System-Beta-1.3.53-beta.3-x64.dmg](https://github.com/kmm331752-ai/scims-trade-erp/releases/download/v1.3.53-beta.3/Supplier-Customer-Management-System-Beta-1.3.53-beta.3-x64.dmg) | 181.4 MB | DMG nativo `x64` con firma ad-hoc + verificación RSA/SHA-512 |
 
-- **SHA-256 (Windows EXE)**: `4df5a42f977ed297a22cc0b3e6d00dec507496bf80ef31c1936387bb915d67f4`
+- **SHA-256 (Windows EXE)**: `9b63b8333c3d5258391b26d2f9e4c9490163944cfa179acd45aadc517177b01a`
 - **Esquema de base de datos**: `v30` (actualización sin pérdida de datos)
 - **Todas las versiones**: [GitHub Releases](https://github.com/kmm331752-ai/scims-trade-erp/releases)
 
-### Novedades en `v1.3.53-beta.2`
+### Novedades en `v1.3.53-beta.3`
 
 - **Miniaturas de producto (SKU) en PDF y Excel**: inserción automática de fotos en cotizaciones, PI, catálogos (con código HS, uds/caja, CBM y peso bruto), SO, PO, RFQ, CI y PL.
 - **Paquete ZIP de documentos comerciales (`PI + SO + CI + PL`)**: exporta toda la documentación de un pedido o embarque en un solo archivo ZIP y guárdala automáticamente en la bóveda.
