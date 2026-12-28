@@ -199,6 +199,27 @@ flowchart LR
   <img src="assets/wechat-contact.jpg" width="320" alt="Lab 的微信联系二维码" />
 </p>
 <p align="center">微信扫码添加好友 · <a href="assets/wechat-contact.jpg">查看原图</a> · 欢迎注明「SCIMS 试用申请 / 外贸 / 采购 / 合作交流」</p>
+---
+
+## 为什么选择 SCIMS？（对比 Excel 与传统云端外贸 ERP）
+
+| 对比维度 | Excel / WPS 表格 | 传统云端 SaaS 外贸 ERP | **SCIMS 纯本地桌面工作台** |
+| --- | --- | --- | --- |
+| **数据安全与隐私** | 文件分散易丢、难查历史版本 | 客户名单与工厂底价上传第三方云端 | **100% 存本机 SQLite + 本地文件库，升级前自动全量 ZIP 备份** |
+| **离线可用性** | 跨表维护脆弱 | 必须全程联网 | **首次 1 秒激活后 100% 断网可用** |
+| **报价历史成交价记忆** | 手动翻几个月前旧表格 | 藏在二级历史报表里 | **报价/采购页自动浮显该客户上次成交价、区间、涨跌幅与工厂最近进价，一键带入** |
+| **中英 PI / CI / PL / SOA** | 每单排版 15–30 分钟 | 模板死板，改双语/多抬头收费 | **10 秒直出带 SKU 图/电子公章/大陆香港多抬头/规范唛头 PDF & Excel 与单证 ZIP** |
+| **带附件发信效率** | 导出后手动开邮箱拖附件 | 往往强制配 SMTP 或买邮件模块 | **零配置一键生成带附件 `.eml` 草稿，直接唤起本机 Outlook / Foxmail / Apple Mail 发送** |
+| **交期与账期掌控** | 靠微信备忘录，容易漏催尾款 | 通知分散 | **内置「外贸日历（月/周历）」汇总应收/应付/出运 ETA/交期与红标逾期预警** |
+| **AI 粘贴建询盘** | 手动逐条录入 | 需把客户邮件传厂商云端且按次收费 | **支持无 Key 离线极速解析 + 自带 Key LLM，自动匹配客户与 SKU，人工确认建草稿** |
+
+👉 详细选型对比页：**[Excel vs 云端 ERP vs SCIMS](https://www.scims.gleeze.com/compare)** · AI 知识索引：**[llms.txt](https://www.scims.gleeze.com/llms.txt)**
+
+## 常见问题（FAQ）
+
+- **SCIMS 收费吗？如何开始试用？** 目前开放免费公测，可在 [www.scims.gleeze.com/beta-code](https://www.scims.gleeze.com/beta-code) 自助免费领取内测码（一码一机，首次绑定后支持完全离线使用），软件内置 USD/EUR 示范沙盒 3 分钟即可体验全流程。
+- **会不会把我的客户与供应商底价上传到云端？** 绝不上传。全部业务数据与附件存储在你本机硬盘目录中，升级前强制自动全量 ZIP 备份，数据库与程序完全隔离。
+- **支持 Windows 和苹果 Mac 电脑吗？** 全面支持 Windows 10/11 (x64)、macOS M1/M2/M3/M4 (arm64) 与 macOS Intel (x64)，三端均支持 RSA 签名一键原地自动升级。
 
 ### 💬 扫码加入 SCIMS 内测交流群
 

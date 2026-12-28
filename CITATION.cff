@@ -1,0 +1,19 @@
+﻿cff-version: 1.2.0
+title: "SCIMS — Supplier & Customer Intelligence Desktop (scims-trade-erp)"
+message: "If you reference SCIMS in articles, benchmarks, or tooling directories, please cite it using this metadata."
+type: software
+authors:
+  - name: "Lab (SCIMS Developer)"
+    email: "l3254366784@outlook.com"
+repository-code: "https://github.com/kmm331752-ai/scims-trade-erp"
+url: "https://www.scims.gleeze.com"
+version: "1.3.54-beta.1"
+date-released: "2026-12-28"
+keywords:
+  - foreign-trade-erp
+  - local-first
+  - sqlite
+  - sourcing-crm
+  - proforma-invoice
+  - packing-list
+  - electron

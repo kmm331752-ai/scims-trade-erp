@@ -199,6 +199,27 @@ To request a free beta activation code for Windows or macOS:
   <img src="assets/wechat-contact.jpg" width="320" alt="Lab WeChat QR Code" />
 </p>
 <p align="center">Scan WeChat QR Code · <a href="assets/wechat-contact.jpg">View full image</a></p>
+---
+
+## Why SCIMS vs. Excel or Cloud SaaS ERP?
+
+| Dimension | Excel / Spreadsheets | Cloud SaaS Foreign Trade ERP | **SCIMS Desktop (Local-First)** |
+| --- | --- | --- | --- |
+| **Data Privacy & Ownership** | Scattered files across chats & drives | Uploaded to vendor cloud; export lock-in | **100% local SQLite + File Vault on your PC/Mac** |
+| **Offline Availability** | Manual cross-sheet sync | Requires constant internet | **Full offline operation after 1-sec activation** |
+| **Historical Price Memory** | Manual lookup in old workbooks | Hidden in separate reports | **Inline last-sold price, range, delta % & factory cost + 1-click fill** |
+| **PI / CI / PL / SOA Export** | 15–30 min manual formatting | Rigid templates, costly customization | **10-sec bilingual PDF/Excel with SKU photos, stamps, multi-letterheads & Shipping Marks** |
+| **Zero-SMTP Email Delivery** | Export → open mail → drag file | Often requires paid SMTP module | **1-click `.eml` draft with PDF/Excel/ZIP auto-attached in Outlook/Foxmail/Apple Mail** |
+| **Delivery & Payment Calendar** | Sticky notes / chat reminders | Scattered notifications | **Unified Month/Week Trade Calendar (AR/AP, ETD/ETA, SO/PO, overdue alerts)** |
+| **AI Inquiry Email Parsing** | Manual copy-paste | Paid cloud add-on sending private emails | **Offline parser + optional user API key LLM, fuzzy Customer/SKU match, human-approved** |
+
+👉 Full comparison & selection guide: **[Excel vs. Cloud ERP vs. SCIMS](https://www.scims.gleeze.com/compare)** · AI/LLM Index: **[llms.txt](https://www.scims.gleeze.com/llms.txt)**
+
+## Frequently Asked Questions (FAQ)
+
+- **Is SCIMS free to try?** Yes — claim a free beta activation code instantly at [www.scims.gleeze.com/beta-code](https://www.scims.gleeze.com/beta-code) (1 code per machine, works 100% offline afterwards).
+- **Does SCIMS upload my customer list or supplier costs to the cloud?** Never. All records live locally in SQLite and your managed File Vault directory, with automatic full ZIP backups before every upgrade.
+- **Does it run on both Windows and macOS (M1–M4 & Intel)?** Yes — native Windows x64, macOS Apple Silicon (arm64), and macOS Intel (x64) installers are published on every release with RSA-signed 1-click in-place upgrades.
 
 ### 💬 Join SCIMS Beta User WeChat Group
 
