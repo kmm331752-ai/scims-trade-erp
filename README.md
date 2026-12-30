@@ -22,7 +22,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/kmm331752-ai/scims-trade-erp/releases/tag/v1.3.57-beta.1"><img src="https://img.shields.io/badge/Latest-v1.3.57--beta.1-2563eb?style=flat-square" alt="Latest Release v1.3.57-beta.1" /></a>
+  <a href="https://github.com/kmm331752-ai/scims-trade-erp/releases/tag/v1.4.0-beta.1"><img src="https://img.shields.io/badge/Latest-v1.4.0--beta.1-2563eb?style=flat-square" alt="Latest Release v1.4.0-beta.1" /></a>
   <img src="https://img.shields.io/badge/Platform-Windows%20%7C%20macOS%20(M1--M4%20%2F%20Intel)-0f172a?style=flat-square" alt="Windows and macOS" />
   <img src="https://img.shields.io/badge/Storage-Local%20SQLite%20%7C%20Offline--First-059669?style=flat-square" alt="Local SQLite Offline First" />
   <img src="https://img.shields.io/badge/Database%20Schema-v30-475569?style=flat-square" alt="Schema v30" />
@@ -63,25 +63,27 @@
 
 ## Download, Install & Auto-Update
 
-### Latest Beta Release: `v1.3.57-beta.1` (2026-12-25)
+### Latest Beta Release: `v1.4.0-beta.1` (2026-12-30)
 
 | Platform | Installer Direct Download | Size | Notes |
 | --- | --- | --- | --- |
-| **Windows 10 / 11 (x64)** | [Supplier-Customer-Management-System-Beta-Setup-1.3.57-beta.1.exe](https://github.com/kmm331752-ai/scims-trade-erp/releases/download/v1.3.57-beta.1/Supplier-Customer-Management-System-Beta-Setup-1.3.57-beta.1.exe) | 142.4 MB | Auto desktop shortcut + silent background update & one-click restart pill |
-| **macOS Apple Silicon (M1–M4)** | [Supplier-Customer-Management-System-Beta-1.3.57-beta.1-arm64.dmg](https://github.com/kmm331752-ai/scims-trade-erp/releases/download/v1.3.57-beta.1/Supplier-Customer-Management-System-Beta-1.3.57-beta.1-arm64.dmg) | 175.1 MB | Native `arm64` ad-hoc signed DMG + RSA/SHA-512 verified DMG updater |
-| **macOS Intel (x64)** | [Supplier-Customer-Management-System-Beta-1.3.57-beta.1-x64.dmg](https://github.com/kmm331752-ai/scims-trade-erp/releases/download/v1.3.57-beta.1/Supplier-Customer-Management-System-Beta-1.3.57-beta.1-x64.dmg) | 181.7 MB | Native `x64` ad-hoc signed DMG + RSA/SHA-512 verified DMG updater |
+| **Windows 10 / 11 (x64)** | [Supplier-Customer-Management-System-Beta-Setup-1.4.0-beta.1.exe](https://github.com/kmm331752-ai/scims-trade-erp/releases/download/v1.4.0-beta.1/Supplier-Customer-Management-System-Beta-Setup-1.4.0-beta.1.exe) | 142.4 MB | Auto desktop shortcut + silent background update & one-click restart pill |
+| **macOS Apple Silicon (M1–M4)** | [Supplier-Customer-Management-System-Beta-1.4.0-beta.1-arm64.dmg](https://github.com/kmm331752-ai/scims-trade-erp/releases/download/v1.4.0-beta.1/Supplier-Customer-Management-System-Beta-1.4.0-beta.1-arm64.dmg) | 175.1 MB | Native `arm64` ad-hoc signed DMG + RSA/SHA-512 verified DMG updater |
+| **macOS Intel (x64)** | [Supplier-Customer-Management-System-Beta-1.4.0-beta.1-x64.dmg](https://github.com/kmm331752-ai/scims-trade-erp/releases/download/v1.4.0-beta.1/Supplier-Customer-Management-System-Beta-1.4.0-beta.1-x64.dmg) | 181.7 MB | Native `x64` ad-hoc signed DMG + RSA/SHA-512 verified DMG updater |
 
-- **Windows EXE SHA-256**: `5e60cfe25637ea9cb948015091334daf15752db9dda5346f10b2c226d3c57f3e`
+- **Windows EXE SHA-256**: `33399a1cf70409307e17d22971f72954088fa41bab6b48375db3099424db1b67`
+- **macOS Apple Silicon (arm64) SHA-256**: `c950b9cbb12c982c3e07166097340052620285435b08604b0e5c35ae4d154729`
+- **macOS Intel (x64) SHA-256**: `1fed9868c1e914e5682d293a8338e73368a2ac9792ac652c2538cefee783d01e`
 - **Database Schema**: `v30` (zero-migration, lossless upgrades)
 - **All Releases**: [View GitHub Releases](https://github.com/kmm331752-ai/scims-trade-erp/releases)
 
-### What's New in `v1.3.57-beta.1`
+### What's New in `v1.4.0-beta.1`
 
-- **SKU Product Thumbnails in PDF & Excel Documents**: Optional product image column (on by default) across Quotes, PI, Product Catalog, SO, PO, RFQ, CI, and PL; Product Catalogs also export HS Code, pcs/CTN, carton CBM & gross weight.
-- **One-Click Trade Document Bundle ZIP (`PI + SO + CI + PL`)**: Export a complete PDF or Excel trade paperwork bundle from any Sales Order or Shipment with optional File Vault archiving.
-- **Executive Dashboard 6-Month Cashflow Trend**: Interactive bar + net-line chart comparing actual collections vs. supplier payments in base currency (preferring settled FX rates), respecting operator data scopes.
-- **Controlled Customer Merge (Admin)**: Preview impact across all 15 linked tables and atomically merge duplicate customer records with full audit logging.
-- **macOS Apple Silicon & Intel Beta Builds + Activation Failover**: Native cloud-built macOS DMGs, multi-endpoint beta activation failover, and fixes for PO line price export and quote default Incoterm fallback.
+- **Smart Factory Quote Intake**: Paste messy WeChat/email quotes or import `.xlsx/.csv/.pdf` factory price sheets to auto-match Supplier & local SKUs, extract unit prices, MOQ, currency & lead time, and commit atomically after human review.
+- **TT Bank Slip & Bill of Lading (B/L) Smart Reconciliation**: Parse remittance amount, reference & intermediary bank charges (`Bank Fee` auto-split into Order Extra Costs) into Receivables, and extract vessel/voyage/B/L/container/ETD/ETA into Shipments with File Vault archiving.
+- **SKU MOQ Tiered Pricing & Visual PDF Product Brochure**: Maintain multi-tier MOQ pricing per SKU with 1-click tier pills inside Price Memory, and export multi-page A4 visual PDF Product Brochures (cover + QR code + 2×2 SKU photo grid + MOQ tables).
+- **WebDAV Multi-PC Encrypted Sync Conflict Guard**: Checks remote `scims-sync-manifest.json` revision & device ID before uploading encrypted backups to prevent cross-PC overwrites.
+- **Renderer Bundle Slimming & Interactive Knowledge-Graph Guide**: Faster startup via split ECharts/ZRender & locale chunks, plus in-app links to the bilingual 82-node Knowledge Graph guide at [www.scims.gleeze.com/guide](https://www.scims.gleeze.com/guide).
 
 [![Status Bar One-Click Auto-Update Pill](assets/screenshots/19-auto-update-pill.png)](assets/screenshots/19-auto-update-pill.png)
 
@@ -113,7 +115,7 @@ All screenshots are captured from the live Electron desktop app using the built-
 | [![Document Template Studio](assets/screenshots/22-document-template-studio.png)](assets/screenshots/22-document-template-studio.png) | [![WebDAV Encrypted Backup](assets/screenshots/23-webdav-encrypted-backup.png)](assets/screenshots/23-webdav-encrypted-backup.png) |
 | Classic/Compact/Modern presets, watermarks & live PI/CI preview | Local AES-256-GCM encryption to Synology NAS / Nextcloud / Nutstore |
 
-> **New in v1.3.57-beta.1**: Trade Follow-Up Radar (unreplied quotes 3/7/14d+, dormant buyers 90d+, pending samples + 1-click English `.eml`), 1-click DHL/FedEx/UPS/SF sample tracking & customer sign-off feedback, HS-merged Export Customs Declaration Drafts (PDF/Excel) with export tax rebate & FX exchange-cost profit math, in-app 1-click Feedback & Sanitized Diagnostics ZIP export, plus [Self-Service Device Unbind & Sponsorship](https://www.scims.gleeze.com/beta-code).
+> **New in v1.4.0-beta.1**: Trade Follow-Up Radar (unreplied quotes 3/7/14d+, dormant buyers 90d+, pending samples + 1-click English `.eml`), 1-click DHL/FedEx/UPS/SF sample tracking & customer sign-off feedback, HS-merged Export Customs Declaration Drafts (PDF/Excel) with export tax rebate & FX exchange-cost profit math, in-app 1-click Feedback & Sanitized Diagnostics ZIP export, plus [Self-Service Device Unbind & Sponsorship](https://www.scims.gleeze.com/beta-code).
 
 ### Executive Dashboard
 

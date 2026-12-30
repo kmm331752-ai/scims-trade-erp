@@ -22,7 +22,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/kmm331752-ai/scims-trade-erp/releases/tag/v1.3.57-beta.1"><img src="https://img.shields.io/badge/Latest-v1.3.57--beta.1-2563eb?style=flat-square" alt="Latest Release v1.3.57-beta.1" /></a>
+  <a href="https://github.com/kmm331752-ai/scims-trade-erp/releases/tag/v1.4.0-beta.1"><img src="https://img.shields.io/badge/Latest-v1.4.0--beta.1-2563eb?style=flat-square" alt="Latest Release v1.4.0-beta.1" /></a>
   <img src="https://img.shields.io/badge/Platform-Windows%20%7C%20macOS%20(M1--M4%20%2F%20Intel)-0f172a?style=flat-square" alt="Windows and macOS" />
   <img src="https://img.shields.io/badge/Storage-Local%20SQLite%20%7C%20Offline--First-059669?style=flat-square" alt="Local SQLite Offline First" />
   <img src="https://img.shields.io/badge/Database%20Schema-v30-475569?style=flat-square" alt="Schema v30" />
@@ -60,25 +60,27 @@
 
 ## Download, Installation & Updates
 
-### Aktuelle Beta-Version: `v1.3.57-beta.1` (2026-12-25)
+### Aktuelle Beta-Version: `v1.4.0-beta.1` (2026-12-30)
 
 | Plattform | Direkter Download | Größe | Hinweise |
 | --- | --- | --- | --- |
-| **Windows 10 / 11 (x64)** | [Supplier-Customer-Management-System-Beta-Setup-1.3.57-beta.1.exe](https://github.com/kmm331752-ai/scims-trade-erp/releases/download/v1.3.57-beta.1/Supplier-Customer-Management-System-Beta-Setup-1.3.57-beta.1.exe) | 142.4 MB | Automatische Desktop-Verknüpfung + stiller Hintergrund-Download & 1-Klick-Neustart |
-| **macOS Apple Silicon (M1–M4)** | [Supplier-Customer-Management-System-Beta-1.3.57-beta.1-arm64.dmg](https://github.com/kmm331752-ai/scims-trade-erp/releases/download/v1.3.57-beta.1/Supplier-Customer-Management-System-Beta-1.3.57-beta.1-arm64.dmg) | 175.1 MB | Natives `arm64`-DMG (Ad-hoc-Signatur) + RSA/SHA-512-geprüfter Update-Download |
-| **macOS Intel (x64)** | [Supplier-Customer-Management-System-Beta-1.3.57-beta.1-x64.dmg](https://github.com/kmm331752-ai/scims-trade-erp/releases/download/v1.3.57-beta.1/Supplier-Customer-Management-System-Beta-1.3.57-beta.1-x64.dmg) | 181.7 MB | Natives `x64`-DMG (Ad-hoc-Signatur) + RSA/SHA-512-geprüfter Update-Download |
+| **Windows 10 / 11 (x64)** | [Supplier-Customer-Management-System-Beta-Setup-1.4.0-beta.1.exe](https://github.com/kmm331752-ai/scims-trade-erp/releases/download/v1.4.0-beta.1/Supplier-Customer-Management-System-Beta-Setup-1.4.0-beta.1.exe) | 142.4 MB | Automatische Desktop-Verknüpfung + stiller Hintergrund-Download & 1-Klick-Neustart |
+| **macOS Apple Silicon (M1–M4)** | [Supplier-Customer-Management-System-Beta-1.4.0-beta.1-arm64.dmg](https://github.com/kmm331752-ai/scims-trade-erp/releases/download/v1.4.0-beta.1/Supplier-Customer-Management-System-Beta-1.4.0-beta.1-arm64.dmg) | 175.1 MB | Natives `arm64`-DMG (Ad-hoc-Signatur) + RSA/SHA-512-geprüfter Update-Download |
+| **macOS Intel (x64)** | [Supplier-Customer-Management-System-Beta-1.4.0-beta.1-x64.dmg](https://github.com/kmm331752-ai/scims-trade-erp/releases/download/v1.4.0-beta.1/Supplier-Customer-Management-System-Beta-1.4.0-beta.1-x64.dmg) | 181.7 MB | Natives `x64`-DMG (Ad-hoc-Signatur) + RSA/SHA-512-geprüfter Update-Download |
 
-- **Windows EXE SHA-256**: `5e60cfe25637ea9cb948015091334daf15752db9dda5346f10b2c226d3c57f3e`
+- **Windows EXE SHA-256**: `33399a1cf70409307e17d22971f72954088fa41bab6b48375db3099424db1b67`
+- **SHA-256 (macOS arm64)**: `c950b9cbb12c982c3e07166097340052620285435b08604b0e5c35ae4d154729`
+- **SHA-256 (macOS x64)**: `1fed9868c1e914e5682d293a8338e73368a2ac9792ac652c2538cefee783d01e`
 - **Datenbankschema**: `v30` (verlustfreies Upgrade ohne Migration)
 - **Alle Releases**: [GitHub Releases](https://github.com/kmm331752-ai/scims-trade-erp/releases)
 
-### Neu in `v1.3.57-beta.1`
+### Neu in `v1.4.0-beta.1`
 
-- **SKU-Produktbilder in PDF- & Excel-Dokumenten**: automatische Einbettung von Produktfotos in Angebote, PI, Kataloge (inkl. HS-Code, Stück/Karton, CBM & Bruttogewicht), SO, PO, RFQ, CI und Packlisten.
-- **1-Klick-Handelsdokumenten-ZIP (`PI + SO + CI + PL`)**: komplettes Exportpaket direkt aus dem Kundenauftrag oder der Sendung inklusive optionaler Archivierung.
-- **6-Monats-Cashflow-Trend im Executive Dashboard**: übersichtliches Balken-/Liniendiagramm für Zahlungseingänge, Lieferantenzahlungen und Netto-Cashflow in der Basiswährung.
-- **Kontrollierte Kundenzusammenführung (Admin)**: Auswirkungsvorschau über alle 15 verknüpften Tabellen und transaktionale Zusammenführung inklusive Audit-Log.
-- **Native macOS-Builds (Apple Silicon & Intel) + Ausfallsicherung bei der Aktivierung**.
+- **Intelligenter Import von Lieferantenangeboten**: WeChat-/E-Mail-Text einfügen oder `.xlsx/.csv/.pdf` importieren — automatische Zuordnung von Lieferant & SKU, Preis, MOQ und Lieferzeit mit menschlicher Prüfung.
+- **Smarter Abgleich für TT-Bankbelege & Bill of Lading (B/L)**: automatische Erfassung von Zahlungseingang und Bankgebühren (direkt als Auftragsnebenkosten verbucht) sowie Schiff, B/L-Nr., Container und ETD/ETA.
+- **MOQ-Staffelpreise & visueller PDF-Produktkatalog**: mehrstufige Mengenpreise pro SKU mit 1-Klick-Übernahme und Export mehrseitiger A4-PDF-Broschüren (Deckblatt + QR-Code + 2×2-SKU-Bilder + MOQ-Tabelle).
+- **WebDAV-Konfliktschutz für mehrere PCs**: prüft vor dem Upload verschlüsselter Backups die Remote-Revision in `scims-sync-manifest.json`, um versehentliches Überschreiben zu verhindern.
+- **Schlankeres Bundle & interaktiver Wissensgraph**: schnellerer Start durch aufgeteilte Chunks sowie direkter Zugang zum Handbuch unter [www.scims.gleeze.com/guide](https://www.scims.gleeze.com/guide).
 
 ### Hinweis zum Erststart (Beta-Builds ohne kommerzielles Zertifikat)
 

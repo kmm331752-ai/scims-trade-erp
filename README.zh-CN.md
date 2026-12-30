@@ -22,7 +22,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/kmm331752-ai/scims-trade-erp/releases/tag/v1.3.57-beta.1"><img src="https://img.shields.io/badge/Latest-v1.3.57--beta.1-2563eb?style=flat-square" alt="Latest Release v1.3.57-beta.1" /></a>
+  <a href="https://github.com/kmm331752-ai/scims-trade-erp/releases/tag/v1.4.0-beta.1"><img src="https://img.shields.io/badge/Latest-v1.4.0--beta.1-2563eb?style=flat-square" alt="Latest Release v1.4.0-beta.1" /></a>
   <img src="https://img.shields.io/badge/Platform-Windows%20%7C%20macOS%20(M1--M4%20%2F%20Intel)-0f172a?style=flat-square" alt="Windows and macOS" />
   <img src="https://img.shields.io/badge/Storage-Local%20SQLite%20%7C%20Offline--First-059669?style=flat-square" alt="Local SQLite Offline First" />
   <img src="https://img.shields.io/badge/Database%20Schema-v30-475569?style=flat-square" alt="Schema v30" />
@@ -63,25 +63,27 @@
 
 ## 下载安装与自动更新
 
-### 最新内测版本：`v1.3.57-beta.1`（2026-12-25）
+### 最新内测版本：`v1.4.0-beta.1`（2026-12-30）
 
 | 平台与芯片架构 | 安装包直链 | 大小 | 说明 |
 | --- | --- | --- | --- |
-| **Windows 10 / 11 (x64)** | [Supplier-Customer-Management-System-Beta-Setup-1.3.57-beta.1.exe](https://github.com/kmm331752-ai/scims-trade-erp/releases/download/v1.3.57-beta.1/Supplier-Customer-Management-System-Beta-Setup-1.3.57-beta.1.exe) | 142.4 MB | 自动创建桌面图标，支持后台自动下载验签与状态栏绿色胶囊一键重启升级 |
-| **macOS Apple Silicon（M1–M4）** | [Supplier-Customer-Management-System-Beta-1.3.57-beta.1-arm64.dmg](https://github.com/kmm331752-ai/scims-trade-erp/releases/download/v1.3.57-beta.1/Supplier-Customer-Management-System-Beta-1.3.57-beta.1-arm64.dmg) | 175.1 MB | 原生 `arm64` Ad-hoc 签名 DMG，内置 RSA/SHA-512 更新包校验与 Finder 打开覆盖升级 |
-| **macOS Intel（x64）** | [Supplier-Customer-Management-System-Beta-1.3.57-beta.1-x64.dmg](https://github.com/kmm331752-ai/scims-trade-erp/releases/download/v1.3.57-beta.1/Supplier-Customer-Management-System-Beta-1.3.57-beta.1-x64.dmg) | 181.7 MB | 原生 `x64` Ad-hoc 签名 DMG，内置 RSA/SHA-512 更新包校验与 Finder 打开覆盖升级 |
+| **Windows 10 / 11 (x64)** | [Supplier-Customer-Management-System-Beta-Setup-1.4.0-beta.1.exe](https://github.com/kmm331752-ai/scims-trade-erp/releases/download/v1.4.0-beta.1/Supplier-Customer-Management-System-Beta-Setup-1.4.0-beta.1.exe) | 142.4 MB | 自动创建桌面图标，支持后台自动下载验签与状态栏绿色胶囊一键重启升级 |
+| **macOS Apple Silicon（M1–M4）** | [Supplier-Customer-Management-System-Beta-1.4.0-beta.1-arm64.dmg](https://github.com/kmm331752-ai/scims-trade-erp/releases/download/v1.4.0-beta.1/Supplier-Customer-Management-System-Beta-1.4.0-beta.1-arm64.dmg) | 175.1 MB | 原生 `arm64` Ad-hoc 签名 DMG，内置 RSA/SHA-512 更新包校验与 Finder 打开覆盖升级 |
+| **macOS Intel（x64）** | [Supplier-Customer-Management-System-Beta-1.4.0-beta.1-x64.dmg](https://github.com/kmm331752-ai/scims-trade-erp/releases/download/v1.4.0-beta.1/Supplier-Customer-Management-System-Beta-1.4.0-beta.1-x64.dmg) | 181.7 MB | 原生 `x64` Ad-hoc 签名 DMG，内置 RSA/SHA-512 更新包校验与 Finder 打开覆盖升级 |
 
-- **Windows 安装包 SHA-256**：`5e60cfe25637ea9cb948015091334daf15752db9dda5346f10b2c226d3c57f3e`
+- **Windows 安装包 SHA-256**：`33399a1cf70409307e17d22971f72954088fa41bab6b48375db3099424db1b67`
+- **macOS Apple Silicon (arm64) SHA-256**：`c950b9cbb12c982c3e07166097340052620285435b08604b0e5c35ae4d154729`
+- **macOS Intel (x64) SHA-256**：`1fed9868c1e914e5682d293a8338e73368a2ac9792ac652c2538cefee783d01e`
 - **数据库结构版本**：Schema `v30`（老版本升级零数据损失）
 - **历史版本**：[查看全部 GitHub Releases](https://github.com/kmm331752-ai/scims-trade-erp/releases)
 
-### `v1.3.57-beta.1` 核心更新亮点
+### `v1.4.0-beta.1` 核心更新亮点
 
-- **PDF / Excel 单据嵌入 SKU 产品缩略图**：报价单、PI、产品目录、SO、PO、RFQ、CI、PL 支持一键附带 SKU 缩略图；产品目录同步带出 HS 编码、装箱数、CBM 与毛重；示范沙盒预置 4 张 SKU 缩略图。
-- **一键打包外贸单证 ZIP（`PI + SO + CI + PL`）**：从销售订单或货运单一键导出成套 PDF/Excel 外贸单证压缩包并自动归档文件库。
-- **经营驾驶舱「近 6 个月收付款现金流趋势」图表**：按实收/实付日期折算本位币（优先使用结汇汇率）直观展示现金流走势，严格遵守数据范围隔离。
-- **管理员受控合并重复客户**：展示 15 类关联记录迁移影响预览，单事务原子迁移项目、询价、报价、订单、应收、售后、联系人、地址、附件与数据范围，保留双边审计日志。
-- **macOS 双架构上线与多节点激活容灾**：新增 Apple Silicon（M1–M4）与 Intel 双架构 DMG；支持多备用激活节点自动容灾切换，并修复采购单导出单价字段与报价默认 Incoterm 回退。
+- **工厂报价单智能粘贴 / 导入解析**：支持粘贴微信/邮件报价原文或导入 `.xlsx/.csv/.pdf` 报价表，自动匹配供应商与本地 SKU、识别单价/MOQ/币种/交期，人工核对勾选后一键事务入库并归档原件。
+- **TT 银行水单 & 海运提单 B/L 智能核销归档**：自动抽取水单实收金额、参考号与中间行扣费（自动拆入订单附加费用），以及提单船名、航次、提单号、柜号与 ETD/ETA，一键回填台账并归档原件至本地文件库。
+- **SKU MOQ 阶梯价 & 可视化 PDF 电子产品画册**：按起订量区间维护多档阶梯价并在报价/采购历史价记忆栏一键带入；支持一键生成 A4 多页精美 PDF 选品画册（品牌封面 + 二维码 + 2×2 SKU 图卡 + MOQ 阶梯价表）。
+- **WebDAV 多电脑加密同步防覆盖保护**：上传前校验远端 `scims-sync-manifest.json` 版本号与设备指纹，防止办公室与家用电脑互相覆盖最新账目（支持强制覆盖或独立快照）。
+- **前端拆包瘦身 & 官网可视化知识网手册**：拆离图表与语言包提升冷启动响应速度；软件内直达中英双语 82 节点知识网在线手册 [www.scims.gleeze.com/guide](https://www.scims.gleeze.com/guide)。
 
 [![底部状态栏一键重启升级胶囊](assets/screenshots/19-auto-update-pill.png)](assets/screenshots/19-auto-update-pill.png)
 
@@ -113,7 +115,7 @@
 | [![单据可视化版式预览](assets/screenshots/22-document-template-studio.png)](assets/screenshots/22-document-template-studio.png) | [![WebDAV 加密备份](assets/screenshots/23-webdav-encrypted-backup.png)](assets/screenshots/23-webdav-encrypted-backup.png) |
 | 经典/紧凑/现代版式 + 多抬头与水印实时所见即所得 | 本机加密后再同步至坚果云 / 群晖 NAS / Nextcloud |
 
-> **v1.3.57-beta.1 新增**：驾驶舱「外贸跟进雷达（报价未回复/沉睡老客/寄样未反馈 + 一键英文 .eml）」、样品一键查件与客户反馈闭环、HS 编码自动归并出口报关草单（PDF/Excel）与退税换汇成本精算、软件内一键反馈与脱敏诊断包导出、以及官网[换机自助解绑与赞助支持](https://www.scims.gleeze.com/beta-code)。
+> **v1.4.0-beta.1 新增**：驾驶舱「外贸跟进雷达（报价未回复/沉睡老客/寄样未反馈 + 一键英文 .eml）」、样品一键查件与客户反馈闭环、HS 编码自动归并出口报关草单（PDF/Excel）与退税换汇成本精算、软件内一键反馈与脱敏诊断包导出、以及官网[换机自助解绑与赞助支持](https://www.scims.gleeze.com/beta-code)。
 
 ### 经营驾驶舱
 
