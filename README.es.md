@@ -96,6 +96,18 @@
 
 ## Capturas de pantalla
 
+### ✨ Novedades visuales en v1.4.0-beta.1 (Precios Fábrica · Comprobante TT · Catálogo PDF · WebDAV)
+
+| Importación inteligente de cotizaciones de fábrica | Conciliación TT con desglose de comisión bancaria |
+| --- | --- |
+| [![Importación de cotizaciones](assets/screenshots/24-factory-quote-intake.png)](assets/screenshots/24-factory-quote-intake.png) | [![Conciliación TT](assets/screenshots/25-tt-bank-slip-reconcile.png)](assets/screenshots/25-tt-bank-slip-reconcile.png) |
+| Empareja proveedor, SKU, precio, MOQ y plazo con revisión humana antes de guardar | Extrae importe recibido y registra automáticamente la comisión bancaria en gastos |
+
+| Precios escalonados MOQ y Catálogo PDF A4 en vivo | WebDAV AES-256-GCM + Protección Multi-PC |
+| --- | --- |
+| [![Catálogo PDF A4](assets/screenshots/26-moq-pdf-brochure.png)](assets/screenshots/26-moq-pdf-brochure.png) | [![Protección WebDAV Multi-PC](assets/screenshots/23-webdav-encrypted-backup.png)](assets/screenshots/23-webdav-encrypted-backup.png) |
+| Portada con QR, cuadrícula 2×2 de fotos SKU, HS/CBM y tabla de precios MOQ | Comprueba la revisión remota antes de subir para evitar sobrescrituras entre PCs |
+
 Capturas reales de la aplicación de escritorio Electron usando el entorno Demo integrado. Haz clic en cualquier imagen para verla en alta resolución.
 
 [![Panel Ejecutivo SCIMS](assets/screenshots/01-dashboard.png)

@@ -96,6 +96,18 @@
 
 ## Screenshots
 
+### ✨ Neue Highlights in v1.4.0-beta.1 (Werksangebote · TT-Bankbeleg · PDF-Broschüre · WebDAV)
+
+| Intelligenter Import von Lieferantenangeboten | Smarter TT-Bankbeleg-Abgleich & Bankgebühren-Split |
+| --- | --- |
+| [![Import von Lieferantenangeboten](assets/screenshots/24-factory-quote-intake.png)](assets/screenshots/24-factory-quote-intake.png) | [![TT-Bankbeleg-Abgleich](assets/screenshots/25-tt-bank-slip-reconcile.png)](assets/screenshots/25-tt-bank-slip-reconcile.png) |
+| Automatische Zuordnung von Lieferant, SKU, Preis, MOQ & Lieferzeit mit Prüfung | Erkennt Zahlungseingang & verbucht Bankgebühren automatisch als Nebenkosten |
+
+| MOQ-Staffelpreise & visuelle A4-PDF-Broschüre | WebDAV AES-256-GCM + Multi-PC-Konfliktschutz |
+| --- | --- |
+| [![A4-PDF-Produktbroschüre](assets/screenshots/26-moq-pdf-brochure.png)](assets/screenshots/26-moq-pdf-brochure.png) | [![WebDAV Multi-PC-Konfliktschutz](assets/screenshots/23-webdav-encrypted-backup.png)](assets/screenshots/23-webdav-encrypted-backup.png) |
+| Live-Vorschau mit Cover-QR, 2×2-SKU-Fotos, HS/CBM und MOQ-Staffelpreisen | Prüft Remote-Revision vor dem Upload, um versehentliches Überschreiben zu verhindern |
+
 Echte Desktop-Aufnahmen aus der integrierten Demo-Sandbox. Klicken Sie auf ein Bild für die volle Auflösung.
 
 [![SCIMS Executive Dashboard](assets/screenshots/01-dashboard.png)

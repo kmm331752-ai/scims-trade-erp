@@ -101,6 +101,18 @@
 
 ## Product Screenshots
 
+### ✨ v1.4.0-beta.1 New Highlights (Factory Quote Intake · TT Bank Slip · MOQ PDF Brochure · Multi-PC Guard)
+
+| Smart Factory Quote Intake (WeChat / Excel / PDF) | TT Bank Slip Smart Reconciliation & Auto Bank-Fee Split |
+| --- | --- |
+| [![Smart Factory Quote Intake](assets/screenshots/24-factory-quote-intake.png)](assets/screenshots/24-factory-quote-intake.png) | [![TT Bank Slip Smart Reconciliation](assets/screenshots/25-tt-bank-slip-reconcile.png)](assets/screenshots/25-tt-bank-slip-reconcile.png) |
+| Auto-match Supplier & local SKUs, unit price, MOQ & lead time with human review | Auto-extract received amount & split intermediary Bank Fee into Order Extra Costs |
+
+| SKU MOQ Tiered Pricing & Visual A4 PDF Brochure | WebDAV AES-256-GCM + Multi-PC Sync Conflict Guard |
+| --- | --- |
+| [![Visual A4 PDF Product Brochure](assets/screenshots/26-moq-pdf-brochure.png)](assets/screenshots/26-moq-pdf-brochure.png) | [![WebDAV Multi-PC Conflict Guard](assets/screenshots/23-webdav-encrypted-backup.png)](assets/screenshots/23-webdav-encrypted-backup.png) |
+| Live A4 preview with cover QR, 2×2 SKU photos, HS/CBM & MOQ price tables | Checks remote sync manifest revision before upload to prevent cross-PC overwrites |
+
 All screenshots are captured from the live Electron desktop app using the built-in Demo Sandbox. Click any image for full resolution.
 
 ### Latest Live Highlights (Phone Calendar Sync · Container Optimizer · Template Studio · WebDAV AES-256)

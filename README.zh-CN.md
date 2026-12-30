@@ -101,6 +101,18 @@
 
 ## 实际软件界面
 
+### ✨ v1.4.0-beta.1 新增实机亮点（工厂报价解析 · TT 水单拆手续费 · PDF 选品画册 · WebDAV 多端防覆盖）
+
+| 工厂报价智能解析入库（微信 / Excel / PDF） | TT 银行水单智能核销（自动拆出中间行扣费） |
+| --- | --- |
+| [![工厂报价智能解析入库](assets/screenshots/24-factory-quote-intake.png)](assets/screenshots/24-factory-quote-intake.png) | [![TT 银行水单智能核销](assets/screenshots/25-tt-bank-slip-reconcile.png)](assets/screenshots/25-tt-bank-slip-reconcile.png) |
+| 自动匹配供应商与本地 SKU、识别单价/MOQ/交期/含税，人工复核一键入库 | 自动识别实收与中间行手续费（拆入订单附加费用算清净利），原件自动归档 |
+
+| SKU MOQ 阶梯价 & 展会精美 A4 PDF 选品画册 | WebDAV 加密备份 & 多电脑防覆盖冲突检测 |
+| --- | --- |
+| [![可视化 A4 PDF 选品画册](assets/screenshots/26-moq-pdf-brochure.png)](assets/screenshots/26-moq-pdf-brochure.png) | [![WebDAV 多端防覆盖冲突检测](assets/screenshots/23-webdav-encrypted-backup.png)](assets/screenshots/23-webdav-encrypted-backup.png) |
+| 品牌封面 + 联系二维码 + 2×2 实拍图卡 + HS/CBM + MOQ 阶梯价表实时预览 | 上传前自动核对远端同步修订号与设备指纹，防止办公室与家用电脑互相覆盖 |
+
 以下为 Electron 桌面端真实运行截图（使用内置外贸示范工作区），点击任意图片可查看高清原图。
 
 ### 最新实机亮点（手机日历订阅 · 智能装柜 · 版式预览 · WebDAV 加密备份）

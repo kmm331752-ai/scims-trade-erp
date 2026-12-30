@@ -96,6 +96,18 @@
 
 ## Скриншоты интерфейса
 
+### ✨ Новые скриншоты v1.4.0-beta.1 (Прайсы фабрик · TT-платёжки · PDF-каталог · WebDAV)
+
+| Умный импорт прайсов фабрик (WeChat / Excel / PDF) | Автосверка TT-платёжек и автовыделение комиссии банка |
+| --- | --- |
+| [![Умный импорт прайсов фабрик](assets/screenshots/24-factory-quote-intake.png)](assets/screenshots/24-factory-quote-intake.png) | [![Автосверка TT-платёжек](assets/screenshots/25-tt-bank-slip-reconcile.png)](assets/screenshots/25-tt-bank-slip-reconcile.png) |
+| Автоподбор поставщика, SKU, цен, MOQ и сроков с проверкой перед сохранением | Извлечение суммы, референса и банковской комиссии с записью в расходы заказа |
+
+| Ступенчатые цены MOQ и визуальный PDF-каталог A4 | WebDAV AES-256-GCM + защита от конфликтов между ПК |
+| --- | --- |
+| [![Визуальный PDF-каталог A4](assets/screenshots/26-moq-pdf-brochure.png)](assets/screenshots/26-moq-pdf-brochure.png) | [![Защита от конфликтов WebDAV](assets/screenshots/23-webdav-encrypted-backup.png)](assets/screenshots/23-webdav-encrypted-backup.png) |
+| Предпросмотр брошюры A4 с QR-кодом, фото SKU 2×2, HS/CBM и таблицей MOQ | Проверка ревизии перед загрузкой предотвращает перезапись между компьютерами |
+
 Реальные скриншоты десктопного приложения (встроенная демо-база). Нажмите на любое изображение для просмотра в полном размере.
 
 [![Панель руководителя SCIMS](assets/screenshots/01-dashboard.png)
